@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURIYA | The Legend Fan Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">SURIYA<span>.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">THE PRIDE OF TAMIL CINEMA</p>
+            <h1>ONE NAME.<br><span>SURIYA.</span></h1>
+            <p class="hero-text">
+                An actor. A performer. An inspiration.
+                A journey beyond boundaries.
+            </p>
+            <a href="#about" class="btn">EXPLORE HIS WORLD</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <section class="about section" id="about">
+        <p class="small-title">THE MAN BEHIND THE LEGEND</p>
+        <h2>ABOUT <span>SURIYA</span></h2>
+
+        <p class="about-text">
+            Suriya is one of the most celebrated actors in Indian cinema.
+            Known for his dedication, versatility and powerful performances,
+            he has inspired millions of fans around the world.
+
+            From unforgettable characters to remarkable transformations,
+            his journey continues to motivate the next generation.
+        </p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>25+</h3>
+                <p>Years in Cinema</p>
+            </div>
+            <div class="stat-card">
+                <h3>50+</h3>
+                <p>Film Appearances</p>
+            </div>
+            <div class="stat-card">
+                <h3>1M+</h3>
+                <p>Inspired Fans</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="movies section" id="movies">
+        <p class="small-title">UNFORGETTABLE PERFORMANCES</p>
+        <h2>ICONIC <span>MOVIES</span></h2>
+
+        <div class="movie-grid">
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=SOORARAI+POTTRU" alt="Soorarai Pottru">
+                <div class="movie-info">
+                    <h3>Soorarai Pottru</h3>
+                    <p>2020 | Drama</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=JAI+BHIM" alt="Jai Bhim">
+                <div class="movie-info">
+                    <h3>Jai Bhim</h3>
+                    <p>2021 | Legal Drama</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=24" alt="24">
+                <div class="movie-info">
+                    <h3>24</h3>
+                    <p>2016 | Sci-Fi</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=GH
+AJINI" alt="Ghajini">
+                <div class="movie-info">
+                    <h3>Ghajini</h3>
+                    <p>2005 | Action</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=SINGAM" alt="Singam">
+                <div class="movie-info">
+                    <h3>Singam</h3>
+                    <p>2010 | Action</p>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://placehold.co/400x550/151515/ffffff?text=KAANGUVA" alt="Kanguva">
+                <div class="movie-info">
+                    <h3>Kanguva</h3>
+                    <p>2024 | Fantasy Action</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+        <p class="small-title">MEMORABLE MOMENTS</p>
+        <h2>FAN <span>GALLERY</span></h2>
+
+        <div class="gallery-grid">
+            <img src="https://placehold.co/500x350/222222/ffffff?text=SURIYA+01" alt="Suriya fan gallery">
+            <img src="https://placehold.co/500x350/222222/ffffff?text=SURIYA+02" alt="Suriya fan gallery">
+            <img src="https://placehold.co/500x350/222222/ffffff?text=SURIYA+03" alt="Suriya fan gallery">
+        </div>
+    </section>
+
+    <section class="fan-section">
+        <h2>ARE YOU A <span>REAL FAN?</span></h2>
+        <p>Show your love for our beloved actor!</p>
+
+        <button class="fan-btn" onclick="showLove()">
+            ❤️ I AM A SURIYA FAN
+        </button>
+
+        <h3 id="fanMessage"></h3>
+    </section>
+
+    <footer>
+        <h2>SURIYA<span>.</span></h2>
+        <p>Made with ❤️ by a true Suriya fan.</p>
+        <p class="copyright">© 2026 Suriya Fan Page. An unofficial fan website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

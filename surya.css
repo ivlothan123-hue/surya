@@ -1,0 +1,309 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0,0,0,0.9);
+    border-bottom: 1px solid #292929;
+}
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.logo span, footer span {
+    color: #f5a623;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5a623;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 10%;
+    position: relative;
+    background:
+    linear-gradient(90deg, #080808 20%, rgba(0,0,0,.5)),
+    url('https://placehold.co/1600x900/171717/ffffff?text=SURIYA+HERO+IMAGE')
+    center/cover no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.tagline, .small-title {
+    color: #f5a623;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(55px, 9vw, 110px);
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero h1 span, section h2 span {
+    color: #f5a623;
+}
+
+.hero-text {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.btn, .fan-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #f5a623;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover, .fan-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.section {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 38px;
+    margin: 15px 0 35px;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #bbbbbb;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: #151515;
+    border: 1px solid #292929;
+    padding: 30px;
+    min-width: 180px;
+}
+
+.stat-card h3 {
+    font-size: 35px;
+    color: #f5a623;
+}
+
+.stat-card p {
+    color: #aaa;
+}
+
+.movies {
+    background: #101010;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.movie-card {
+    background: #181818;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid #292929;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    border-color: #f5a623;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 20px;
+}
+
+.movie-info h3 {
+    margin-bottom: 8px;
+}
+
+.movie-info p {
+    color: #f5a623;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.04);
+}
+
+.fan-section {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #191919, #080808);
+}
+
+.fan-section p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+#fanMessage {
+    margin-top: 25px;
+    color: #f5a623;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #050505;
+    border-top: 1px solid #292929;
+}
+
+footer h2 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 8px;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #111;
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 100px 7%;
+    }
+}
+
+@media (max-width: 480px) {
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .stats {
+        gap: 15px;
+    }
+}
